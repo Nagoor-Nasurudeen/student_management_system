@@ -1,0 +1,57 @@
+.update-container {
+    background-color: white;
+    width: 400px;
+    padding: 20px 30px;
+    margin: 80px auto; /* margin-top accounts for fixed header */
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.147);
+    font-family: 'Arial', sans-serif;
+}
+
+.update-container h2 {
+    color: rgb(2, 132, 188);
+    text-align: center;
+    margin-bottom: 20px;
+    cursor: default;
+}
+
+.update-container form div {
+    margin-bottom: 15px;
+}
+
+.update-container label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: rgb(2, 75, 106);
+}
+
+.update-container input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid rgb(2, 132, 188);
+    box-sizing: border-box;
+}
+
+.update-container input:focus {
+    outline: rgb(2, 75, 106);
+    box-shadow: 0 0 4px rgb(2, 132, 188);
+}
+
+.update-container button {
+    background-color: rgb(2, 132, 188);
+    color: #fff;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.update-container button:hover {
+    background-color: rgb(2, 75, 106);
+    box-shadow: 0px 0px 8px rgb(2, 132, 188);
+}
